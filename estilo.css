@@ -1,0 +1,60 @@
+/** Reset CSS*/
+*{margin: 0; 
+padding: 0; 
+box-sizing: border-box;}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: #e9ecff;
+    color: #000000;
+}
+
+header {
+    background: linear-gradient(to right, #091a68, #33096b);
+    color: white;
+    text-align: center;
+    padding: 1em 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 10px;
+    opacity: 0.9;
+}      
+
+form {
+    display: flex;
+    flex-direction: column; 
+    gap: 15px;              
+    max-width: 400px;       
+    margin: 0 auto;         
+    padding: 20px;
+    border: 1px solid #000000;
+    margin-top: 15px;
+}
+
+input[type="text"], input[type="email"], input[type="password"] {
+    width: 100%;
+    padding: 0.5em;
+    margin-bottom: 1em;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+button {
+    width: 100%;
+    padding: 0.7em;
+    background-color: #33096b;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #091a68;
+}
+
+div {
+    text-align: center;
+    margin-top: 1em;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
